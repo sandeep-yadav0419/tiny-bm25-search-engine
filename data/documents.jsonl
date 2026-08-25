@@ -1,0 +1,4 @@
+{"id":"doc-1","title":"Backend API Design","text":"Design reliable Python FastAPI services with SQL, caching, and observability."}
+{"id":"doc-2","title":"Search Engine Fundamentals","text":"Learn inverted indexes, tokenization, BM25 ranking, and explainable query scoring."}
+{"id":"doc-3","title":"Frontend Performance","text":"Measure React rendering, bundle size, accessibility, and web performance."}
+{"id":"doc-4","title":"Distributed Systems","text":"Explore replication, consistency, partitioning, queues, and failure recovery."}
